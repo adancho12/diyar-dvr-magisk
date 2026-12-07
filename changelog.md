@@ -1,4 +1,4 @@
-# Diyar DVR phase25 v6.38
+# Diyar DVR v6.39
 
 ВАЖНО:
 
